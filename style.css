@@ -1,0 +1,249 @@
+/* GENERAL PAGE STYLING */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: #e8e8e8;
+}
+
+/* BOOK COVER */
+.cover {
+    width: 500px;
+    height: 750px;
+    position: relative;
+    overflow: hidden;
+    background-color: #f45b86;
+
+/* RADIAL BACKGROUND COLORS */
+background-image:
+/* PINK CENTER */
+        radial-gradient(
+            ellipse at center,
+            #f84b83 0%,
+            #fa608d 40%,
+            transparent 75%
+        ),
+
+/* WARM YELLOW CENTER */
+        radial-gradient(
+            ellipse at center,
+            #ffd078 0%,
+            #ffad78 35%,
+            transparent 75%
+        ),
+
+/* GREEN UPPER LEFT */
+        radial-gradient(
+            ellipse at center,
+            #65a94e 0%,
+            #85b64f 35%,
+            transparent 75%
+        ),
+
+/* GREEN UPPER RIGHT */
+        radial-gradient(
+            ellipse at center,
+            #70ad4d 0%,
+            #91b64e 35%,
+            transparent 75%
+        ),
+
+/* PINK BOTTOM */
+        radial-gradient(
+            ellipse at center,
+            #f65387 0%,
+            #ffb36e 45%,
+            transparent 80%
+        ),
+
+/* TURQUOISE CENTER */
+        radial-gradient(
+            ellipse at center,
+            #00a6bd 0%,
+            #008eae 55%,
+            transparent 85%
+        );
+
+    background-repeat: no-repeat;
+
+/* INITIAL GRADIENT SIZES */
+    background-size:
+        65% 65%,
+        65% 65%,
+        65% 65%,
+        65% 65%,
+        65% 65%,
+        65% 65%;
+
+/* GRADIENT POSITIONS */
+    background-position:
+        50% 22%,
+        50% 42%,
+        0% 0%,
+        100% 0%,
+        50% 100%,
+        50% 50%;
+
+    animation: radialMove 7s ease-in-out infinite;
+}
+
+/* RADIAL GRADIENT ANIMATION */
+@keyframes radialMove {
+
+/* START SMALL */
+    0% {
+        background-size:
+            65% 65%,
+            65% 65%,
+            65% 65%,
+            65% 65%,
+            65% 65%,
+            65% 65%;
+    }
+
+/* EXPAND OUTWARD */
+    50% {
+        background-size:
+            160% 160%,
+            160% 160%,
+            160% 160%,
+            160% 160%,
+            160% 160%,
+            160% 160%;
+    }
+
+/* SHRINK BACK INWARD */
+    100% {
+        background-size:
+            65% 65%,
+            65% 65%,
+            65% 65%,
+            65% 65%,
+            65% 65%,
+            65% 65%;
+    }
+
+}
+
+/* BLUE HORIZONTAL STRIPE */
+.blue-stripe {
+    width: 100%;
+    height: 16.5%;
+    background-color: #009fbd;
+    position: absolute;
+    top: 46.5%;
+    left: 0px;
+    opacity: 0.9;
+    z-index: 1;
+}
+
+
+/* MAIN TITLE */
+.title {
+    width: 100%;
+    position: absolute;
+    top: 31%;
+    text-align: center;
+    color: #fff9e9;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    z-index: 2;
+    text-shadow: 9px 10px #00617d;
+}
+
+/* TITLE LINES */
+.title-line {
+    display: block;
+    white-space: nowrap;
+    font-size: 54px;
+    line-height: 1.15;
+    letter-spacing: -2px;
+}
+.second-line {
+    font-size: 76px;
+}
+
+/* INDIVIDUAL LETTERS */
+.letter {
+    display: inline-block;
+    position: relative;
+}
+
+/* LETTER HOVER EFFECT */
+.letter:hover {
+    animation: wobble 0.5s ease-in-out infinite alternate;
+}
+
+/* WOBBLE ANIMATION */
+@keyframes wobble {
+    0% {
+        transform: rotate(-5deg);
+        top: 0px;
+    }
+
+    50% {
+        transform: rotate(5deg);
+        top: -3px;
+    }
+
+    100% {
+        transform: rotate(-5deg);
+        top: 0px;
+    }
+
+}
+
+/* SUBTITLE */
+.subtitle {
+    position: absolute;
+    top: 54%;
+    width: 100%;
+    text-align: center;
+    color: #fff9e9;
+    font-family: cursive;
+    font-style: italic;
+    font-size: 30px;
+    z-index: 3;
+}
+
+/* AUTHOR NAME */
+.author {
+    position: absolute;
+    top: 62%;
+    width: 100%;
+    text-align: center;
+    color: #fff9e9;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    font-size: 88px;
+    line-height: 1.05;
+    letter-spacing: 2px;
+    text-shadow: 10px 10px #00617d;
+    z-index: 3;
+}
+
+/* AUTHOR LINES */
+.author-line {
+    display: block;
+    white-space: nowrap;
+}
+
+/* BOTTOM DESCRIPTION */
+.description {
+    position: absolute;
+    top: 89%;
+    width: 100%;
+    text-align: center;
+    color: #fff9e9;
+    font-family: cursive;
+    font-style: italic;
+    font-size: 19px;
+    z-index: 3;
+}
